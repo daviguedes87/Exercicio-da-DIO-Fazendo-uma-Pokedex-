@@ -1,0 +1,338 @@
+*{
+    font-family: sans-serif  ;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    padding: 1rem;
+}
+#pokemonList{
+    display:grid;
+    /* O grid-tamplate-columns divide a tela em colunas, o repeat(auto-fill) ele faz com que as colunas de pokemons se repitam quantas vezes
+    a tela do usuário permitir e o minmax(200px,1fr) diz que o cada card no minimo vai ter 200px e o 1fr é a distancia das laterais do card
+    garantindo que os cards fiquem no centro */
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    /*  O gap é o espaco entre cada card de pokemon */
+    gap: 15px;
+}
+
+#pokemonList > li.liPlanta{
+    background-color: rgb(72, 208, 176);
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+#pokemonList > li.liFogo{
+    background-color: rgb(251, 108, 108)    ;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+#pokemonList > li.liagua{
+    background-color: rgb(112, 183, 251)    ;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+#pokemonList > li.lieletrico{
+    background-color: rgb(255, 206, 75)    ;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+#pokemonList > li.linormal{
+    background-color: rgb(54, 169, 222)    ;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+#pokemonList > li.lipsiquico{
+    background-color: rgb(138, 77, 243)    ;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 5px;
+    min-height: 125px;
+    margin: 0.5rem;
+    align-items: flex-start;
+}
+
+#pokemonList > li > img{
+    align-self: flex-end;
+     /* No celular, ela ocupa 60% da largura do card */
+    width: 80%; 
+     /* No computador, ela nunca vai passar de 200px  */
+     max-width: 150px ;
+     /* 2. Garante que o SVG não estique nem amasse */
+     object-fit: contain;  
+     /* 3. A MÁGICA: Empurra a imagem sempre para o fundo do card */
+     margin-top: auto;     
+     /* 1. Definimos uma altura fixa para a "caixa" da imagem */
+     height: 100px;        
+}
+
+#pokemonList > li > p {
+    margin: 0.5rem;
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 0;
+}
+
+#pokemonList > li strong.Planta{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList > li strong.Fogo{
+    background-color:rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList > li strong.Agua{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList > li strong.Normal{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList > li strong.Psiquico{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList > li strong.Eletrico{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    display: block;
+    width: fit-content;
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    padding-right: .5rem;
+}
+#pokemonList li strong{
+    margin-left: -10px;
+}
+#pokemonList > li div > p{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 1rem;
+    display: block;
+    width: fit-content;
+    padding: 0.6rem;
+    margin-bottom: 0.5rem;
+}
+#pokemonList > li > div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: -10px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.modal-overlay {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Fundo escuro transparente */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: transparent; /* Tira o fundo branco geral */
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+#close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px; /* Coloquei na direita para ficar mais intuitivo */
+    font-size: 2.5rem;
+    color: white; /* Cor branca para contrastar com os fundos coloridos */
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+    z-index: 9999; /* A MÁGICA AQUI: Isso obriga ele a ficar por cima da imagem e da cor */
+}
+/* --- CABEÇALHO DO MODAL --- */
+.modal-header {
+    border-radius: 20px 20px 0 0; /* Arredonda só em cima */
+    padding: 3rem 2rem 2rem 2rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-title-area {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.modal-name h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.modal-id {
+    font-size: 1.2rem;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.modal-types {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-types span {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.modal-main-img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin-top: 20px;
+    z-index: 2; /* Fica na frente da área branca */
+    filter: drop-shadow(0px 10px 10px rgba(0,0,0,0.2)); /* Sombra para destacar */
+}
+
+/* --- ÁREA SOBRE (DETALHES) --- */
+.modal-details {
+    background-color: white;
+    border-radius: 30px 30px 20px 20px; /* Arredonda bem o topo */
+    padding: 3rem 2rem 2rem 2rem;
+    margin-top: -50px; /* O TRUQUE: Faz a área branca subir e ficar atrás da imagem */
+    z-index: 1;
+    color: #333;
+}
+
+.modal-details h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #212121; /* Um cinza bem escuro, mais suave que preto */
+}
+
+.about-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.about-item {
+    display: flex;
+    justify-content: flex-start; /* Alinha os itens à esquerda */
+    align-items: center;
+}
+
+.about-label {
+    width: 120px; /* Mantém os rótulos alinhados */
+    color: #757575; /* Cinza claro para o rótulo */
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.about-value {
+    color: #212121; /* Cor escura para o valor, criando contraste */
+    font-weight: bold;
+}
+/* Cores do Cabeçalho do Modal baseadas nas classes dos cards */
+.modal-header.liPlanta { background-color: rgb(72, 208, 176); }
+.modal-header.liFogo { background-color: rgb(251, 108, 108); }
+.modal-header.liagua { background-color: rgb(112, 183, 251); }
+.modal-header.lieletrico { background-color: rgb(255, 206, 75); }
+.modal-header.linormal { background-color: rgb(54, 169, 222); }
+.modal-header.lipsiquico { background-color: rgb(138, 77, 243); }
+
+/* Garante que o topo colorido ocupe o espaço certo */
+.modal-header {
+    border-radius: 20px 20px 0 0; 
+    padding: 3rem 2rem 2rem 2rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
